@@ -1,0 +1,3 @@
+cd /home/udhayan/tamil-pdf-ocr-webapp
+git remote add origin https://github.com/nelliyars/Tamil-pdf-converter.git
+git push -u origin master
