@@ -1,0 +1,10 @@
+flask
+pymupdf
+python-docx
+pillow
+reportlab
+pytesseract
+pdf2image
+rapidocr-onnxruntime
+opencv-python-headless
+gunicorn
